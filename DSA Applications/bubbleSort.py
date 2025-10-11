@@ -3,6 +3,7 @@ lista = [x for x in range(1, 11)]
 shuffle(lista)
 print(f"ANTES: {lista}")
 
+
 def bubbleSort(lista):
     for x in range(0, len(lista)):
         trade = False
