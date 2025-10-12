@@ -1,33 +1,27 @@
-def quicksort(arr, p, r):
-    if p >= r:
-        return
-
-    pivot = p
-    low = p + 1
-    high = r
-
-    while low <= high:
-        # avança low até encontrar elemento > pivot
-        while low <= r and arr[low] <= arr[pivot]:
-            low += 1
-        # recua high até encontrar elemento < pivot
-        while high >= p and arr[high] > arr[pivot]:
-            high -= 1
-        # troca se ainda não cruzaram
-        if low < high:
-            arr[low], arr[high] = arr[high], arr[low]
-
-    # coloca o pivot na posição correta
-    if arr[pivot] > arr[high]:
-        arr[pivot], arr[high] = arr[high], arr[pivot]
-
-    # recursão nas partições
-    quicksort(arr, p, high - 1)
-    quicksort(arr, high + 1, r)
+def quick_sort(array, low=0, high=None):
+    if high is None:
+        high = len(array)-1
+    if low < high:
+        pivot_index = partition(array, low, high)
+        quick_sort(array, low, pivot_index-1)
+        quick_sort(array, pivot_index+1, high)
 
 
-# 🔎 Exemplo para teste de mesa
-arr = [12, 4, 5, 6, 7, 3, 1, 15]
-print("Antes:", arr)
-quicksort(arr, 0, len(arr) - 1)
-print("Depois:", arr)
+def partition(array, low, high):
+    pivot = array[high]
+    pointer = low - 1
+    for i in range(low, high):
+        if array[i] < pivot:
+            pointer += 1
+            array[pointer], array[i] = array[i], array[pointer]
+
+    pointer += 1
+    array[high] = array[pointer]
+    array[pointer] = pivot
+    return pointer
+
+
+lista = [9, 8, 7, 6, 5, 4, 3, 2, 1]
+print(lista)
+quick_sort(lista)
+print(lista)
