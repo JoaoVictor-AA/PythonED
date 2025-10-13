@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2e945757-81c9-4c09-b0b1-6077e1a0302e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/DSA Applications/Sort/Selection.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DSA Applications/DSA_utils/Linked_list.py" beforeDir="false" afterPath="$PROJECT_DIR$/DSA Applications/DSA_utils/Linked_list.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DSA Applications/quickSort.py" beforeDir="false" afterPath="$PROJECT_DIR$/DSA Applications/quickSort.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,21 +49,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.Linked_list.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Queue.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Stack.executor&quot;: &quot;Run&quot;,
-    &quot;Python.bubbleSort.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.mergeSort.executor&quot;: &quot;Run&quot;,
-    &quot;Python.quickSort.executor&quot;: &quot;Run&quot;,
-    &quot;Python.search.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/joaov/OneDrive/Desktop/Python_DSA&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Linked_list.executor": "Run",
+    "Python.Queue.executor": "Run",
+    "Python.Selection.executor": "Run",
+    "Python.Stack.executor": "Run",
+    "Python.bubbleSort.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.mergeSort.executor": "Run",
+    "Python.quickSort.executor": "Run",
+    "Python.search.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/joaov/OneDrive/Desktop/Python_DSA"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\joaov\OneDrive\Desktop\Python_DSA\DSA Applications\Search" />
