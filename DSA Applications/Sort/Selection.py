@@ -12,5 +12,17 @@ def Selection(array: list):
                 min_index = y
         array[x], array[min_index] = array[min_index], array[x]
 
-Selection(lista)
+
+def sel(array: list):
+    index = -1
+    for i in range(len(array)):
+        min = index + 1
+        for j in range(i, len(array)):
+            if array[min] > array[j]:
+                min = j
+        array[index+1], array[min] = array[min], array[index+1]
+        index += 1
+
+
+sel(lista)
 print(lista)

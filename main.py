@@ -1,2 +1,3 @@
 list = ['Y', 'B','V','X', 'C']
-print(list.sort())
+list.sort()
+print(list)
